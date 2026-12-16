@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:17:59Z",
+  "generated_at": "2026-12-16T10:05:12Z",
   "installation_id": "ed166541-2201-4d0a-82ef-8b60c1e624ff",
   "integrity_flags": [],
-  "log_head_hash": "4722180e23e80edc087f50d06f5bc1b55e8ff7fe98abfebe1e66ed70afcd7bca",
-  "log_head_seq": 50,
-  "previous_commit": "cdc0dd4ce9c721110f2f14dd426d317237a39beb",
-  "previous_snapshot_hash": "ad06d42647892f9ff43f111d062443e11da0e0f843f2f48ac00d56f47827d5a3",
+  "log_head_hash": "c65909ac22b9cdc8e721bf733965d26119d474f5178234b9afea71b45bc156bc",
+  "log_head_seq": 69,
+  "previous_commit": "f9ed05995109b2390215c653e87c814ac487b053",
+  "previous_snapshot_hash": "79117af22b7bb9a1775b4b4da34b0c6eca1c8c96826ae8806a3f91a2c020d08f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "db8375c3-1ef5-426f-a696-2deb110ba235",
+  "snapshot_id": "2beb3ae0-0483-4077-92a5-9e34467b85f7",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -280,7 +280,7 @@
           },
           {
             "activity_id": "m3-fill-parentheses",
-            "attempts": 2,
+            "attempts": 3,
             "best_score": {
               "max": 3,
               "score": 3
@@ -289,7 +289,7 @@
           },
           {
             "activity_id": "m3-fix-queue",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -298,7 +298,7 @@
           },
           {
             "activity_id": "m3-match-ops",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 5,
               "score": 5
@@ -307,7 +307,7 @@
           },
           {
             "activity_id": "m3-min-stack",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -316,7 +316,7 @@
           },
           {
             "activity_id": "m3-predict-queue",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -325,7 +325,7 @@
           },
           {
             "activity_id": "m3-predict-stack",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -334,7 +334,7 @@
           },
           {
             "activity_id": "m3-queue-stacks",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -343,7 +343,7 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -352,7 +352,7 @@
           },
           {
             "activity_id": "m3-valid-parentheses",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -362,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m3-stack-queue"
       },
       {
@@ -654,7 +657,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 224
+    "xp_total": 228
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",

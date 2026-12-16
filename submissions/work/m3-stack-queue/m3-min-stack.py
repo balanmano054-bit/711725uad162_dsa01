@@ -6,8 +6,8 @@ class MinStack:
         if not self.stack:
             self.stack.append((val, val))
         else:
-            current_min = min(val, self.stack[-1][1])
-            self.stack.append((val, current_min))
+            smallest = min(val, self.stack[-1][1])
+            self.stack.append((val, smallest))
 
     def pop(self):
         self.stack.pop()
